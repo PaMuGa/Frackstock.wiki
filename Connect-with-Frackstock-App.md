@@ -4,4 +4,4 @@ The RSSI threshold value of -45 was tested with a Samsung Galaxy S5 and could be
 
 ### I'm still ot able to connect
 - Be sure that the advertising is activated (blue advertising indication with LEDs)
-- Measure the received RSSI values with another app (eg. BLE Scanner). Reconfigure the threshold if you never get a RSSI greater or equal to -45 dBm
+- Measure the received RSSI values with another app (eg. BLE Scanner). Reconfigure the threshold if you never get a RSSI greater or equal to -55 dBm
